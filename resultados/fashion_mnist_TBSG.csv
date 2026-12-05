@@ -1,0 +1,5 @@
+dataset,method,points,ef,recall,indexing_s,query_ms,memory_mb
+fashion_mnist,USearch + TBSG,60000,50,0.9964,74.23,0.4901,205.0
+fashion_mnist,USearch + TBSG,60000,64,0.9980,74.23,0.5480,205.0
+fashion_mnist,USearch + TBSG,60000,100,0.9992,74.23,0.6646,205.0
+fashion_mnist,USearch + TBSG,60000,200,1.0000,74.23,0.9619,205.0

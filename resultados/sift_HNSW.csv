@@ -1,0 +1,5 @@
+dataset,method,points,ef,recall,indexing_s,query_ms,memory_mb
+sift,USearch + HNSW,20000,50,0.9780,2.25,0.0938,33.7
+sift,USearch + HNSW,20000,64,0.9892,2.25,0.0754,33.7
+sift,USearch + HNSW,20000,100,0.9988,2.25,0.1324,33.7
+sift,USearch + HNSW,20000,200,0.9996,2.25,0.1791,33.7

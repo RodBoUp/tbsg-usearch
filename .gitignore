@@ -1,0 +1,6 @@
+datos/**/*.bin
+datos/**/*.hdf5
+indices/*
+!indices/.gitkeep
+build/
+*.exe

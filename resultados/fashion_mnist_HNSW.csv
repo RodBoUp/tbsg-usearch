@@ -1,0 +1,5 @@
+dataset,method,points,ef,recall,indexing_s,query_ms,memory_mb
+fashion_mnist,USearch + HNSW,60000,50,0.9868,33.37,0.3416,285.7
+fashion_mnist,USearch + HNSW,60000,64,0.9924,33.37,0.3996,285.7
+fashion_mnist,USearch + HNSW,60000,100,0.9964,33.37,0.4803,285.7
+fashion_mnist,USearch + HNSW,60000,200,0.9996,33.37,0.7851,285.7

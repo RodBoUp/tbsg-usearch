@@ -1,5 +1,0 @@
-dataset,method,points,ef,recall,indexing_s,query_ms,memory_mb
-sift,USearch + TBSG,20000,50,0.9932,4.09,0.1299,17.0
-sift,USearch + TBSG,20000,64,0.9960,4.09,0.1229,17.0
-sift,USearch + TBSG,20000,100,0.9992,4.09,0.1534,17.0
-sift,USearch + TBSG,20000,200,1.0000,4.09,0.2428,17.0
